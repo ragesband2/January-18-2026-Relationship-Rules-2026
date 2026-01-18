@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Rules 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #e91e63;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        
+        .image-container img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 15px;
+            transition: filter 2s ease, box-shadow 2s ease;
+            cursor: pointer;
+        }
+        
+        .image-container img:hover {
+            filter: saturate(2) hue-rotate(20deg);
+            box-shadow: 0 0 30px rgba(233, 30, 99, 0.7);
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 30px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        th {
+            background-color: #e91e63;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.2rem;
+        }
+        
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f8f8f8;
+        }
+        
+        .red-flags {
+            background-color: #ffebee;
+        }
+        
+        .green-flags {
+            background-color: #e8f5e9;
+        }
+        
+        .flag-item {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        
+        .flag-item:hover {
+            background-color: rgba(233, 30, 99, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 20px;
+        }
+        
+        button {
+            background-color: #e91e63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+        
+        button:hover {
+            background-color: #c2185b;
+        }
+        
+        .voice-indicator {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #e91e63;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: none;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(233, 30, 99, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(233, 30, 99, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(233, 30, 99, 0);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .image-container img {
+                width: 150px;
+                height: 150px;
+            }
+            
+            table {
+                font-size: 0.9rem;
+            }
+            
+            th, td {
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relationship Rules 2026</h1>
+        
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/redflags/300/300.jpg" alt="Red Flags" id="redFlagImage">
+            <img src="https://picsum.photos/seed/greenflags/300/300.jpg" alt="Green Flags" id="greenFlagImage">
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Maling Tao / Red Flags</th>
+                        <th>Tamang Tao / Green Flags</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Bipolar</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Hindi bipolar</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Bisexual</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Hindi bisexual</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Lesbian</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Hindi lesbian</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Tomboy</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Hindi tomboy</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Ayaw hindi gusto/ binusted</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Gusto ako/ sya nanligaw sakin</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Hindi tanggap sorry</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Tanggap sorry</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Ayaw may iba</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Gusto walang rebound or ex nbsb or No Boyfriend Since Birth</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Move on, hindi nyako mahal</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Hindi makamove on, mahal ayoko na e</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Hindi tinulungan</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Tinulungan</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Hindi ako mahal</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Mahal nyako</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Hindi akin</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Ang akin, akin</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Walang commitment</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Humanap ng ibang tamang commitment</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Premature</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Friendzones - Relationship</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">3 Month Rule, maling tao</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">1 Year Rule, tamang tao</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Rebound kalimot ako</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Walang iba hindi nyako rebound or kalimot</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Sila na ng ex ko</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Ako lang wala syang iba</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Ninakaw ako ni ex, adultery!</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Nagnakaw ako ng kabila, concubinage</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="red-flags">
+                            <div class="flag-item" data-voice="female">Hindi loyal may iba na</div>
+                        </td>
+                        <td class="green-flags">
+                            <div class="flag-item" data-voice="male">Loyal sya sa akin, ako lang daw mahal nya wala ng iba pa</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="controls">
+            <button id="stopVoice">Hinto ang Boses</button>
+            <button id="changeVoiceRate">Baguhin ang Bilis ng Boses</button>
+        </div>
+    </div>
+    
+    <div class="voice-indicator" id="voiceIndicator">
+        <span id="voiceText">Nagsasalita...</span>
+    </div>
+    
+    <script>
+        // Get all flag items
+        const flagItems = document.querySelectorAll('.flag-item');
+        const voiceIndicator = document.getElementById('voiceIndicator');
+        const voiceText = document.getElementById('voiceText');
+        const stopButton = document.getElementById('stopVoice');
+        const changeRateButton = document.getElementById('changeVoiceRate');
+        const redFlagImage = document.getElementById('redFlagImage');
+        const greenFlagImage = document.getElementById('greenFlagImage');
+        
+        // Speech synthesis variables
+        let speech = new SpeechSynthesisUtterance();
+        let voices = [];
+        let currentVoiceRate = 1;
+        
+        // Get available voices
+        window.speechSynthesis.onvoiceschanged = () => {
+            voices = window.speechSynthesis.getVoices();
+        };
+        
+        // Function to speak text
+        function speakText(text, voiceType) {
+            // Cancel any ongoing speech
+            window.speechSynthesis.cancel();
+            
+            // Set up speech
+            speech.text = text;
+            speech.lang = 'fil-PH'; // Filipino language
+            speech.rate = currentVoiceRate;
+            speech.pitch = 1;
+            speech.volume = 1;
+            
+            // Find appropriate voice
+            if (voices.length > 0) {
+                if (voiceType === 'female') {
+                    // Try to find a female voice
+                    const femaleVoice = voices.find(voice => voice.name.includes('female') || voice.name.includes('Female'));
+                    if (femaleVoice) {
+                        speech.voice = femaleVoice;
+                    } else {
+                        // Fallback to any voice
+                        speech.voice = voices[0];
+                    }
+                } else {
+                    // Try to find a male voice
+                    const maleVoice = voices.find(voice => voice.name.includes('male') || voice.name.includes('Male'));
+                    if (maleVoice) {
+                        speech.voice = maleVoice;
+                    } else {
+                        // Fallback to any voice
+                        speech.voice = voices[0];
+                    }
+                }
+            }
+            
+            // Show voice indicator
+            voiceIndicator.style.display = 'block';
+            voiceText.textContent = 'Nagsasalita...';
+            
+            // Handle speech events
+            speech.onend = () => {
+                voiceIndicator.style.display = 'none';
+            };
+            
+            speech.onerror = () => {
+                voiceIndicator.style.display = 'none';
+                alert('May mali sa pagboses. Subukan ulit.');
+            };
+            
+            // Start speaking
+            window.speechSynthesis.speak(speech);
+        }
+        
+        // Add click event to flag items
+        flagItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const text = item.textContent;
+                const voiceType = item.getAttribute('data-voice');
+                speakText(text, voiceType);
+            });
+        });
+        
+        // Stop button functionality
+        stopButton.addEventListener('click', () => {
+            window.speechSynthesis.cancel();
+            voiceIndicator.style.display = 'none';
+        });
+        
+        // Change voice rate button functionality
+        changeRateButton.addEventListener('click', () => {
+            // Cycle through different rates
+            if (currentVoiceRate === 1) {
+                currentVoiceRate = 0.8;
+                alert('Mabagal na ang bilis ng boses.');
+            } else if (currentVoiceRate === 0.8) {
+                currentVoiceRate = 1.2;
+                alert('Mabilis na ang bilis ng boses.');
+            } else {
+                currentVoiceRate = 1;
+                alert('Normal na ang bilis ng boses.');
+            }
+        });
+        
+        // Add click event to images
+        redFlagImage.addEventListener('click', () => {
+            speakText("Mga Red Flags sa relasyon. Pindutin ang bawat item para marinig ang detalye.", "female");
+        });
+        
+        greenFlagImage.addEventListener('click', () => {
+            speakText("Mga Green Flags sa relasyon. Pindutin ang bawat item para marinig ang detalye.", "male");
+        });
+    </script>
+</body>
+</html>
